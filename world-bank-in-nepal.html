@@ -207,6 +207,12 @@
       </ul>
     </section>
 
+    <aside class="book-qa-promo" aria-labelledby="book-qa-promo-heading">
+      <h2 id="book-qa-promo-heading">Questions and answers</h2>
+      <p>Responses to questions raised in media interviews and peer review of this book.</p>
+      <a class="btn btn-primary btn-sm" href="book-qa.html">Read the Q&amp;A</a>
+    </aside>
+
     <section class="detail-section" style="border-left:none; padding-left:0;" aria-labelledby="author-heading">
       <h2 id="author-heading" class="section-title" style="margin-bottom:1.25rem;">About the Author</h2>
       <div class="author-card author-card--compact">
@@ -262,6 +268,7 @@
         <ul class="footer-links">
           <li><a href="about.html">About</a></li>
           <li><a href="books.html">Books</a></li>
+          <li><a href="book-qa.html">Q&amp;A</a></li>
           <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="author.html">Author</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -305,7 +312,7 @@
 <script>
 (function () {
   var p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
-  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, podcasts: /podcasts\.html$/i, author: /author\.html$/i, contact: /contact\.html$/i };
+  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal|book-qa)\.html$/i, podcasts: /podcasts\.html$/i, author: /author\.html$/i, contact: /contact\.html$/i };
   document.querySelectorAll('.nav-links a[data-nav]').forEach(function (a) {
     var k = a.getAttribute('data-nav');
     if (!k || k === 'subscribe') return;

@@ -107,6 +107,7 @@
             <a href="world-bank-in-nepal.html" class="btn btn-primary btn-sm">Read full details</a>
             <a href="#" class="btn btn-sm btn-outline-dark">Download Preview</a>
           </div>
+          <a href="book-qa.html" class="book-qa-secondary-link">Questions and answers →</a>
         </div>
       </article>
 
@@ -168,6 +169,7 @@
         <ul class="footer-links">
           <li><a href="about.html">About</a></li>
           <li><a href="books.html">Books</a></li>
+          <li><a href="book-qa.html">Q&amp;A</a></li>
           <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="author.html">Author</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -211,7 +213,7 @@
 <script>
 (function () {
   var p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
-  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, podcasts: /podcasts\.html$/i, author: /author\.html$/i, contact: /contact\.html$/i };
+  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal|book-qa)\.html$/i, podcasts: /podcasts\.html$/i, author: /author\.html$/i, contact: /contact\.html$/i };
   document.querySelectorAll('.nav-links a[data-nav]').forEach(function (a) {
     var k = a.getAttribute('data-nav');
     if (!k || k === 'subscribe') return;

@@ -170,6 +170,102 @@ function initSuggestTopicForm() {
   });
 }
 
+function initQaAccordion() {
+  const accordion = document.getElementById('qa-accordion');
+  if (!accordion) return;
+
+  const items = Array.from(accordion.querySelectorAll('.qa-item'));
+
+  const setPanelHeight = (item, open) => {
+    const panel = item.querySelector('.qa-panel');
+    if (!panel) return;
+    if (open) {
+      panel.style.height = panel.scrollHeight + 'px';
+    } else {
+      panel.style.height = panel.scrollHeight + 'px';
+      // Force reflow so the close transition starts from the current height
+      void panel.offsetHeight;
+      panel.style.height = '0px';
+    }
+  };
+
+  const openItem = (item, updateHash) => {
+    const trigger = item.querySelector('.qa-trigger');
+    const panel = item.querySelector('.qa-panel');
+    if (!trigger || !panel) return;
+    item.classList.add('is-open');
+    trigger.setAttribute('aria-expanded', 'true');
+    setPanelHeight(item, true);
+    if (updateHash && item.id) {
+      history.replaceState(null, '', '#' + item.id);
+    }
+  };
+
+  const closeItem = (item) => {
+    const trigger = item.querySelector('.qa-trigger');
+    if (!trigger) return;
+    item.classList.remove('is-open');
+    trigger.setAttribute('aria-expanded', 'false');
+    setPanelHeight(item, false);
+  };
+
+  // Initialize heights: open items expand, closed stay at 0
+  items.forEach((item) => {
+    const panel = item.querySelector('.qa-panel');
+    if (!panel) return;
+    if (item.classList.contains('is-open')) {
+      panel.style.height = 'auto';
+    } else {
+      panel.style.height = '0px';
+    }
+  });
+
+  items.forEach((item) => {
+    const trigger = item.querySelector('.qa-trigger');
+    const panel = item.querySelector('.qa-panel');
+    if (!trigger || !panel) return;
+
+    trigger.addEventListener('click', () => {
+      const isOpen = item.classList.contains('is-open');
+      if (isOpen) {
+        closeItem(item);
+        if (item.id && window.location.hash === '#' + item.id) {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+      } else {
+        openItem(item, true);
+      }
+    });
+
+    panel.addEventListener('transitionend', (e) => {
+      if (e.propertyName !== 'height') return;
+      if (item.classList.contains('is-open')) {
+        panel.style.height = 'auto';
+      }
+    });
+  });
+
+  const openFromHash = () => {
+    const hash = window.location.hash.replace(/^#/, '');
+    if (!hash) return;
+    const target = document.getElementById(hash);
+    if (!target || !target.classList.contains('qa-item')) return;
+    items.forEach((item) => {
+      if (item === target) {
+        openItem(item, false);
+      } else if (item.classList.contains('is-open')) {
+        closeItem(item);
+      }
+    });
+    requestAnimationFrame(() => {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  };
+
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initSmoothScroll();
   initNotifyForms();
@@ -179,4 +275,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initBackToTop();
   initContactForm();
   initSuggestTopicForm();
+  initQaAccordion();
 });
