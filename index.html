@@ -61,10 +61,11 @@
     <ul class="nav-links">
       <li><a href="about.html" data-nav="about">About</a></li>
       <li><a href="books.html" data-nav="books">Books</a></li>
-      <li><a href="podcasts.html" data-nav="podcasts">Podcasts</a></li>
       <li><a href="author.html" data-nav="author">Author</a></li>
+      <li><a href="research.html" data-nav="research">Research</a></li>
+      <li><a href="book-qa.html" data-nav="qa">Q &amp; A</a></li>
+      <li><a href="podcasts.html" data-nav="podcasts">Podcasts</a></li>
       <li><a href="contact.html" data-nav="contact">Contact</a></li>
-      <li><a href="#newsletter" class="nav-cta" data-nav="subscribe">Subscribe</a></li>
     </ul>
   </div>
 </nav>
@@ -151,6 +152,44 @@
   </div>
 </div>
 
+<section id="features">
+  <div class="section-inner">
+    <span class="section-label">Explore</span>
+    <h2 class="section-title">Seven features</h2>
+    <p class="section-subtitle">Independent research, books, and public conversation on Nepal's development.</p>
+    <div class="what-we-do-grid">
+      <a class="what-we-do-card" href="about.html">
+        <h3>About</h3>
+        <p>Ideas matter most when they lead to better decisions.</p>
+      </a>
+      <a class="what-we-do-card" href="books.html">
+        <h3>Books</h3>
+        <p>A book should do more than explain the world, it should challenge how we think about changing it.</p>
+      </a>
+      <a class="what-we-do-card" href="author.html">
+        <h3>Author</h3>
+        <p>Behind every argument is a journey of ideas, institutions, and experience.</p>
+      </a>
+      <a class="what-we-do-card" href="research.html">
+        <h3>Research</h3>
+        <p>Critical economic questions deserve more than headlines, they deserve evidence.</p>
+      </a>
+      <a class="what-we-do-card" href="book-qa.html">
+        <h3>Q &amp; A</h3>
+        <p>The strongest ideas should withstand the toughest questions.</p>
+      </a>
+      <a class="what-we-do-card" href="podcasts.html">
+        <h3>Podcasts</h3>
+        <p>Some ideas deserve to be heard, debated, and challenged, not merely read.</p>
+      </a>
+      <a class="what-we-do-card" href="contact.html">
+        <h3>Contact</h3>
+        <p>Serious ideas grow through serious conversation.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="about-section" id="about">
   <div class="section-inner">
     <div class="about-grid">
@@ -219,9 +258,7 @@
         </div>
         <div class="book-card-body">
           <p class="book-card-desc">
-            This volume examines five decades of World Bank engagement in Nepal. It covers
-            the shift from infrastructure-focused aid to inclusive development and assesses
-            achievements, shortcomings, and future policy options.
+            The World Bank in Nepal: Towards New Horizons provides a comprehensive and critical examination of more than five decades of World Bank Group engagement in Nepal, assessing the evolution, achievements, limitations, and future direction of one of the country's most important development partnerships. It analyzes how World Bank support has evolved from an early concentration on agriculture, transport, irrigation, energy, and physical infrastructure toward a broader agenda incorporating human capital, social protection, governance, institutional reform, climate resilience, disaster risk management, digital transformation, financial inclusion, and private-sector development.
           </p>
           <div class="book-card-tags">
             <span class="tag">Development Economics</span>
@@ -365,11 +402,11 @@
         <ul class="footer-links">
           <li><a href="about.html">About</a></li>
           <li><a href="books.html">Books</a></li>
-          <li><a href="book-qa.html">Q&amp;A</a></li>
-          <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="author.html">Author</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="book-qa.html">Q &amp; A</a></li>
+          <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="index.html#newsletter">Subscribe</a></li>
         </ul>
       </div>
       <div>
@@ -409,7 +446,7 @@
 <script>
 (function () {
   var p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
-  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, podcasts: /podcasts\.html$/i, author: /author\.html$/i, contact: /contact\.html$/i };
+  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, author: /author\.html$/i, research: /research\.html$/i, qa: /book-qa\.html$/i, podcasts: /podcasts\.html$/i, contact: /contact\.html$/i };
   document.querySelectorAll('.nav-links a[data-nav]').forEach(function (a) {
     var k = a.getAttribute('data-nav');
     if (!k || k === 'subscribe') return;

@@ -65,10 +65,11 @@
     <ul class="nav-links">
       <li><a href="about.html" data-nav="about">About</a></li>
       <li><a href="books.html" data-nav="books">Books</a></li>
-      <li><a href="podcasts.html" data-nav="podcasts">Podcasts</a></li>
       <li><a href="author.html" data-nav="author">Author</a></li>
+      <li><a href="research.html" data-nav="research">Research</a></li>
+      <li><a href="book-qa.html" data-nav="qa">Q &amp; A</a></li>
+      <li><a href="podcasts.html" data-nav="podcasts">Podcasts</a></li>
       <li><a href="contact.html" data-nav="contact">Contact</a></li>
-      <li><a href="index.html#newsletter" class="nav-cta" data-nav="subscribe">Subscribe</a></li>
     </ul>
   </div>
 </nav>
@@ -127,6 +128,16 @@
   </aside>
 
   <article class="book-detail-main">
+    <div class="book-covers">
+      <figure>
+        <!-- Front cover image file images/wb-nepal-front-cover.jpg must be supplied. Reuses the filename referenced for this volume. -->
+        <img src="images/wb-nepal-front-cover.jpg" alt="Front cover of The World Bank in Nepal: Towards New Horizons" />
+      </figure>
+      <figure>
+        <!-- Back cover image file images/wb-nepal-back-cover.jpg must be supplied. -->
+        <img src="images/wb-nepal-back-cover.jpg" alt="Back cover of The World Bank in Nepal: Towards New Horizons" />
+      </figure>
+    </div>
     <section class="detail-section" aria-labelledby="abstract-heading">
       <h2 id="abstract-heading">Abstract</h2>
       <p>The World Bank in Nepal: Towards New Horizons provides a comprehensive and critical examination of more than five decades of World Bank Group engagement in Nepal, assessing the evolution, achievements, limitations, and future direction of one of the country's most important development partnerships. It analyzes how World Bank support has evolved from an early concentration on agriculture, transport, irrigation, energy, and physical infrastructure toward a broader agenda incorporating human capital, social protection, governance, institutional reform, climate resilience, disaster risk management, digital transformation, financial inclusion, and private-sector development.</p>
@@ -266,11 +277,11 @@
         <ul class="footer-links">
           <li><a href="about.html">About</a></li>
           <li><a href="books.html">Books</a></li>
-          <li><a href="book-qa.html">Q&amp;A</a></li>
-          <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="author.html">Author</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="book-qa.html">Q &amp; A</a></li>
+          <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="index.html#newsletter">Subscribe</a></li>
         </ul>
       </div>
       <div>
@@ -310,7 +321,7 @@
 <script>
 (function () {
   var p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
-  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal|book-qa)\.html$/i, podcasts: /podcasts\.html$/i, author: /author\.html$/i, contact: /contact\.html$/i };
+  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, author: /author\.html$/i, research: /research\.html$/i, qa: /book-qa\.html$/i, podcasts: /podcasts\.html$/i, contact: /contact\.html$/i };
   document.querySelectorAll('.nav-links a[data-nav]').forEach(function (a) {
     var k = a.getAttribute('data-nav');
     if (!k || k === 'subscribe') return;

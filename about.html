@@ -45,10 +45,11 @@
     <ul class="nav-links">
       <li><a href="about.html" data-nav="about">About</a></li>
       <li><a href="books.html" data-nav="books">Books</a></li>
-      <li><a href="podcasts.html" data-nav="podcasts">Podcasts</a></li>
       <li><a href="author.html" data-nav="author">Author</a></li>
+      <li><a href="research.html" data-nav="research">Research</a></li>
+      <li><a href="book-qa.html" data-nav="qa">Q &amp; A</a></li>
+      <li><a href="podcasts.html" data-nav="podcasts">Podcasts</a></li>
       <li><a href="contact.html" data-nav="contact">Contact</a></li>
-      <li><a href="index.html#newsletter" class="nav-cta" data-nav="subscribe">Subscribe</a></li>
     </ul>
   </div>
 </nav>
@@ -69,6 +70,11 @@
 
 <section class="page-main">
   <div class="section-inner" style="padding-top:3.5rem;">
+    <div class="section-intro">
+      <p class="section-intro__epigraph">Ideas matter most when they lead to better decisions.</p>
+      <p class="section-intro__note">This platform brings together decades of work in development economics, public finance, governance, institutional reform, and economic policy. It highlights the principal areas of professional engagement, current research priorities, and the guiding principles that shape the work presented here. At its core is a commitment to evidence, independence, critical inquiry, and development that strengthens institutions rather than merely expanding interventions.</p>
+    </div>
+
     <blockquote class="mission-quote">
       We connect development data with policy analysis. Our research is independent and
       accessible to policymakers, practitioners, and citizens of Nepal.
@@ -178,11 +184,11 @@
         <ul class="footer-links">
           <li><a href="about.html">About</a></li>
           <li><a href="books.html">Books</a></li>
-          <li><a href="book-qa.html">Q&amp;A</a></li>
-          <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="author.html">Author</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="book-qa.html">Q &amp; A</a></li>
+          <li><a href="podcasts.html">Podcasts</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="index.html#newsletter">Subscribe</a></li>
         </ul>
       </div>
       <div>
@@ -222,7 +228,7 @@
 <script>
 (function () {
   var p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
-  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, podcasts: /podcasts\.html$/i, author: /author\.html$/i, contact: /contact\.html$/i };
+  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, author: /author\.html$/i, research: /research\.html$/i, qa: /book-qa\.html$/i, podcasts: /podcasts\.html$/i, contact: /contact\.html$/i };
   document.querySelectorAll('.nav-links a[data-nav]').forEach(function (a) {
     var k = a.getAttribute('data-nav');
     if (!k || k === 'subscribe') return;

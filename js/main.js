@@ -146,6 +146,81 @@ function initBackToTop() {
   });
 }
 
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function initContactSubjectPrefill() {
+  const path = (window.location.pathname || '').replace(/\\/g, '/');
+  if (!/contact\.html$/i.test(path)) return;
+
+  const params = new URLSearchParams(window.location.search);
+  const raw = params.get('subject');
+  if (raw == null || raw === '') return;
+
+  let decoded = raw;
+  try {
+    decoded = decodeURIComponent(raw);
+  } catch (err) {
+    decoded = raw;
+  }
+
+  const escaped = escapeHtml(decoded);
+  const subjectEl = document.getElementById('contact-subject');
+  const messageEl = document.getElementById('contact-message');
+
+  if (subjectEl) {
+    if (subjectEl.tagName === 'SELECT') {
+      let matched = false;
+      Array.from(subjectEl.options).forEach((opt) => {
+        if (opt.value === decoded || opt.textContent === decoded) {
+          subjectEl.value = opt.value;
+          matched = true;
+        }
+      });
+      if (!matched) {
+        const opt = document.createElement('option');
+        opt.value = decoded;
+        opt.textContent = decoded;
+        opt.selected = true;
+        subjectEl.appendChild(opt);
+        subjectEl.value = decoded;
+      }
+    } else {
+      subjectEl.value = decoded;
+    }
+  } else if (messageEl) {
+    messageEl.value = decoded + (messageEl.value ? '\n\n' + messageEl.value : '');
+  }
+
+  if (subjectEl) {
+    subjectEl.setAttribute('data-prefill', escaped);
+  }
+}
+
+function initActiveNav() {
+  const p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
+  const keys = {
+    about: /about\.html$/i,
+    books: /(books|world-bank-in-nepal)\.html$/i,
+    author: /author\.html$/i,
+    research: /research\.html$/i,
+    qa: /book-qa\.html$/i,
+    podcasts: /podcasts\.html$/i,
+    contact: /contact\.html$/i
+  };
+  document.querySelectorAll('.nav-links a[data-nav]').forEach((a) => {
+    const k = a.getAttribute('data-nav');
+    if (!k || k === 'subscribe') return;
+    if (keys[k] && keys[k].test(p)) a.classList.add('active');
+  });
+}
+
 function initContactForm() {
   const form = document.getElementById('contact-form');
   const thank = document.getElementById('contact-thankyou');
@@ -274,6 +349,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initBackToTop();
   initContactForm();
+  initContactSubjectPrefill();
+  initActiveNav();
   initSuggestTopicForm();
   initQaAccordion();
 });
