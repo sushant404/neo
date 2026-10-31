@@ -1432,6 +1432,8 @@ section { padding: 5rem 2rem; }
   grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
   margin-top: 2rem;
+  counter-reset: author-book;
+  list-style: none;
 }
 
 .author-book-mini {
@@ -1440,6 +1442,8 @@ section { padding: 5rem 2rem; }
   border-radius: 8px;
   padding: 1.25rem 1.1rem;
   box-shadow: var(--shadow-sm);
+  counter-increment: author-book;
+  min-width: 0;
 }
 
 .author-book-mini h3 {
@@ -1449,6 +1453,12 @@ section { padding: 5rem 2rem; }
   color: var(--text-dark);
   line-height: 1.35;
   margin-bottom: 0.65rem;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+.author-book-mini h3::before {
+  content: counter(author-book) ". ";
 }
 
 .expertise-pills {
