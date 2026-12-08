@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /css/
-Disallow: /js/
 
-Sitemap: https://www.nepaleconomicobservatory.org/sitemap.xml
+Sitemap: https://nepaleconomicobservatory.org/sitemap.xml

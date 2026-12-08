@@ -1,67 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://nepaleconomicobservatory.org/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/books.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://nepaleconomicobservatory.org/about.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/world-bank-in-nepal.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nepaleconomicobservatory.org/books.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/book-qa.html</loc>
-    <lastmod>2026-07-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://nepaleconomicobservatory.org/world-bank-in-nepal.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/research.html</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://nepaleconomicobservatory.org/nepal-economy-2026.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/author.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://nepaleconomicobservatory.org/nepal-ldc-transition.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/about.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://nepaleconomicobservatory.org/book-qa.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/podcasts.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://nepaleconomicobservatory.org/research.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
   <url>
-    <loc>https://www.nepaleconomicobservatory.org/contact.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://nepaleconomicobservatory.org/author.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
+  <url>
+    <loc>https://nepaleconomicobservatory.org/podcasts.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://nepaleconomicobservatory.org/contact.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
 </urlset>
