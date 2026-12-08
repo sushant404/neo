@@ -299,6 +299,17 @@ nav {
 
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 
+.hero-text-link {
+  align-self: center;
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-text-link:hover { color: var(--un-blue-light); }
+
 /* Book cover visual in hero */
 .hero-book-wrapper {
   display: flex;
@@ -1240,9 +1251,26 @@ section { padding: 5rem 2rem; }
 
 .principles-strip {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
   margin-bottom: 3rem;
+}
+
+.principle-mark { font-size: 1.25rem; }
+
+.principle-name {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.principle-text {
+  font-size: 0.86rem;
+  color: var(--text-mid);
+  margin-top: 0.5rem;
+  line-height: 1.6;
 }
 
 .independence-note {
@@ -1420,6 +1448,11 @@ section { padding: 5rem 2rem; }
   max-width: 520px;
   margin-left: auto;
   margin-right: auto;
+}
+
+.collab-cta p a {
+  color: var(--un-blue);
+  font-weight: 600;
 }
 
 /* Contact */
