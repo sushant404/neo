@@ -75,28 +75,6 @@
       <p class="section-intro__note">The podcast series brings economic policy, development practice, governance, and institutional reform into direct public conversation. Episodes will examine major contemporary issues, explore arguments developed in the books and research papers, and engage with difficult questions facing Nepal, emerging economies, and the wider development community. The aim is informed discussion that is accessible without sacrificing analytical depth.</p>
     </div>
 
-    <div class="podcast-coming-banner" style="margin-bottom:0;">
-      <div>
-        <div class="podcast-label">Launching soon: The NEO Podcast</div>
-        <h2 class="podcast-banner-title">Be notified at launch</h2>
-        <p class="podcast-banner-desc">
-          Add your email to receive a single message when the first episodes drop. Follow on your preferred platform below.
-        </p>
-        <form class="podcast-banner-form podcast-launch-notify" action="#" method="post">
-          <label class="sr-only" for="podcast-launch-email">Email for launch notification</label>
-          <input id="podcast-launch-email" name="email" type="email" autocomplete="email" placeholder="Your email address" />
-          <button type="submit">Notify Me</button>
-        </form>
-      </div>
-      <div class="podcast-visual">
-        <div class="podcast-visual-inner">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <path d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3z"/>
-          </svg>
-        </div>
-      </div>
-    </div>
-
     <span class="section-label" style="margin-top:3.5rem;">Episodes</span>
     <h2 class="section-title">Coming soon</h2>
     <p class="section-subtitle">Planned conversations drawn from the Observatory's research themes.</p>
@@ -168,18 +146,7 @@
       </div>
     </div>
 
-    <div class="suggest-topic-box">
-      <h2>Suggest a topic</h2>
-      <p>What development question should we discuss next? Share a concise idea. No account is required.</p>
-      <form id="suggest-topic-form" action="#" method="post">
-        <div class="form-group">
-          <label for="suggest-topic-text">Your suggestion</label>
-          <textarea id="suggest-topic-text" name="topic" required placeholder="Describe a topic, policy, or question you'd like to hear discussed."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Submit Suggestion</button>
-      </form>
-      <div id="suggest-thankyou" class="suggest-thankyou" role="status">Thank you. We read every suggestion when planning future episodes.</div>
-    </div>
+    <p class="suggest-topic-line">Suggest a topic for the podcast: email <a href="mailto:contact@nepaleconomicobservatory.org?subject=Podcast%20topic%20suggestion">contact@nepaleconomicobservatory.org</a>.</p>
   </div>
 </section>
 </main>
@@ -237,16 +204,5 @@
 
 <button type="button" class="back-to-top" aria-label="Back to top">↑</button>
 
-<script>
-(function () {
-  var p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
-  var keys = { about: /about\.html$/i, books: /(books|world-bank-in-nepal)\.html$/i, author: /author\.html$/i, research: /research\.html$/i, qa: /book-qa\.html$/i, podcasts: /podcasts\.html$/i, contact: /contact\.html$/i };
-  document.querySelectorAll('.nav-links a[data-nav]').forEach(function (a) {
-    var k = a.getAttribute('data-nav');
-    if (!k || k === 'subscribe') return;
-    if (keys[k] && keys[k].test(p)) a.classList.add('active');
-  });
-})();
-</script>
 </body>
 </html>
