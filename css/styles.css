@@ -1002,6 +1002,7 @@ section { padding: 5rem 2rem; }
   margin-top: 1.75rem;
 }
 
+.book-sidebar-meta h1,
 .book-sidebar-meta h2 {
   font-family: 'Playfair Display', serif;
   font-size: 1.2rem;
@@ -1033,6 +1034,21 @@ section { padding: 5rem 2rem; }
 
 .book-sidebar .book-card-tags { margin-bottom: 1.25rem; }
 
+.book-sidebar-status {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.hero-book-wrapper--start { justify-content: flex-start; }
+
+.book-cover-spacer { height: 12px; }
+
+.book-cover-spacer--lg { height: 16px; }
+
 .back-link {
   display: inline-block;
   margin-top: 1.25rem;
@@ -1044,6 +1060,21 @@ section { padding: 5rem 2rem; }
 }
 
 .back-link:hover { text-decoration: underline; }
+
+.author-card-link { margin-top: 1.25rem; }
+
+.books-more-line {
+  margin-top: 2.5rem;
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+.books-more-line a,
+.detail-section li a {
+  color: var(--un-blue);
+  font-weight: 600;
+}
 
 .book-detail-main {
   min-width: 0;
@@ -1077,6 +1108,13 @@ section { padding: 5rem 2rem; }
   line-height: 1.8;
   margin-bottom: 1rem;
 }
+
+.detail-section--plain {
+  border-left: none;
+  padding-left: 0;
+}
+
+.detail-section--plain .section-title { margin-bottom: 1.25rem; }
 
 .chapter-cards-grid {
   display: grid;

@@ -55,7 +55,7 @@ function initActiveNav() {
   const p = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
   const keys = {
     about: /about\.html$/i,
-    books: /(books|world-bank-in-nepal)\.html$/i,
+    books: /(books|world-bank-in-nepal|nepal-economy-2026|nepal-ldc-transition)\.html$/i,
     author: /author\.html$/i,
     research: /research\.html$/i,
     qa: /book-qa\.html$/i,
